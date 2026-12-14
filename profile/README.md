@@ -37,8 +37,10 @@ All components connect through open REST APIs, so they can be integrated with ex
 | --- | --- |
 | [idt4gdc-digital-twins](https://github.com/innovaintegra/idt4gdc-digital-twins) | Reproducible, containerised reference deployments of ExaDigiT (workload and energy simulation) and OpenDCIM (physical infrastructure), connected in real time by the DT Bridge service. |
 | [idt4gdc-platform](https://github.com/innovaintegra/idt4gdc-platform) | Shared backend for all work packages: Apache Airflow orchestration, FastAPI services, Celery task execution, and PostgreSQL and MongoDB storage, with Docker Compose and Kubernetes configurations. |
+| [idt4gdc-scheduler](https://github.com/innovaintegra/idt4gdc-scheduler) | Carbon- and cost-aware scheduling of compute jobs across data centres, modelled as a constraint program and solved with OR-Tools CP-SAT using regional carbon intensity forecasts and half-hourly electricity prices. |
+| [idt4gdc-forecasting](https://github.com/innovaintegra/idt4gdc-forecasting) | Day-ahead solar PV generation forecasting with a global Temporal Fusion Transformer, compared with LSTM, TCN and N-BEATS models, plus a REST forecast service and the trained models. |
 
-Both repositories are available under the MIT license. More components will be published as the project progresses towards its open-source platform release in 2026.
+idt4gdc-digital-twins and idt4gdc-platform are available under the MIT License; idt4gdc-scheduler and idt4gdc-forecasting are available under the GNU Affero General Public License v3.0.
 
 ## Consortium
 
